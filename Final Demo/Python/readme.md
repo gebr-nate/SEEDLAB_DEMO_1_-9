@@ -3,8 +3,6 @@
 
 `final_demo.py` runs on the Raspberry Pi. It finds ArUco marker **ID 0**, estimates its distance and angle, reads the arrow color next to it, and sends one command to the Arduino. It then waits for the Arduino to finish moving before it sends the next one. It also shows status on a 16x2 I2C LCD and a live camera window.
 
-Back to the [project overview](../README.md) · [Project board](../PROJECT_BOARD.md)
-
 ## Files
 
 | File | Description |
