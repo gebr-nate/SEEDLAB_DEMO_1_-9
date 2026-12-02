@@ -3,7 +3,6 @@
 
 `final_demo.ino` runs on the Arduino. It gets marker commands from the Raspberry Pi over USB serial and moves the robot with closed-loop control from the wheel encoders. Each marker goes through the same cycle: **search, align, drive, arrow turn**. Then the Arduino rearms for the next marker.
 
-Back to the [project overview](../README.md) · [Project board](../PROJECT_BOARD.md)
 
 ## Files
 
