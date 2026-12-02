@@ -19,11 +19,16 @@ This repository holds all code, models, and documentation for our SEED Lab robot
 │   ├── Project_Board/
 │   ├── Python/
 │   └── Simulink/
-└── Demo 2/
+├── Demo 2/
+│   ├── Arduino/
+│   ├── Project_Board/
+│   ├── Python/
+│   └── Simulink/
+└── Final Demo/
+    ├── README.md
+    ├── PROJECT_BOARD.md
     ├── Arduino/
-    ├── Project_Board/
-    ├── Python/
-    └── Simulink/
+    └── Python/
 ```
 
 ### Demo 1
@@ -56,6 +61,19 @@ The robot must be untethered during the test, with no communication of any kind 
 | `Demo 2/Project_Board/` | Record of the project board: which tasks were assigned and who was responsible for each. |
 | `Demo 2/Python/` | Python code, with detailed comments, for finding the beacon, estimating its angle and distance, identifying the arrow direction, and commanding the Arduino. |
 | `Demo 2/Simulink/` | Simulink models used to model the system and tune the controllers, including the 90 degree turn case. |
+
+### Final Demo
+
+The robot follows a continuous path of Aruco markers (marker ID 0). At each marker it stops within 1.5 feet, turns 90 degrees toward the arrow (green = left, red = right), and then searches for the next marker. This repeats until the path is finished, with the robot untethered the whole time.
+
+| Folder | Contents |
+|--------|----------|
+| `Final Demo/README.md` | Full overview of the final demo: how the system works, the serial message format, and quick start steps. |
+| `Final Demo/PROJECT_BOARD.md` | Project board: task assignments and who was responsible for each. |
+| `Final Demo/Arduino/` | Arduino sketch for the search, align, drive, and arrow-turn state machine, with its own README. |
+| `Final Demo/Python/` | Raspberry Pi code for marker detection, distance and angle, arrow color, and commanding the Arduino, with its own README. |
+
+See [`Final Demo/README.md`](Final%20Demo/README.md) for the details.
 
 ## Performance Scoring
 
@@ -91,7 +109,7 @@ Open the `.slx` models in `Demo 2/Simulink/` with MATLAB/Simulink.
 
 ## Project Management
 
-Task assignments and responsibilities are tracked on the GitHub project board for this repository (see `Demo 2/Project_Board/`).
+Task assignments and responsibilities are tracked on the GitHub project board for this repository (see `Demo 2/Project_Board/` and `Final Demo/PROJECT_BOARD.md`).
 
 ## Documentation
 
