@@ -9,7 +9,7 @@ A two-wheel robot that follows a path of ArUco markers without help. A Raspberry
 | Label | Subteam | Name |
 |-------|---------|------|
 | C1 | Controls | Nathan Gebre |
-| C2 | Controls | Bryson Lapham |
+| C2 | Controls | Bryce Lapham |
 | V1 | Computer Vision | Jake Toschik |
 | V2 | Computer Vision | Megan Brady |
 
