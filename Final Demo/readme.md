@@ -61,9 +61,9 @@ flowchart LR
 
 ## Quick Start
 
-1. Upload `Arduino/final_demo.ino` to the Arduino (see [Arduino/README.md](Arduino/README.md)).
+1. Upload `Arduino/final_demo.ino` to the Arduino.
 2. Connect the Arduino to the Pi by USB (shows up as `/dev/ttyACM0`).
-3. On the Pi, run `python3 final_demo.py`, or let the autostart script run it on boot (see [Python/README.md](Python/README.md)).
+3. On the Pi, run `python3 final_demo.py`, or let the autostart script run it on boot.
 4. Place the robot facing roughly toward the first marker. The robot runs the whole path on its own.
 5. On the Pi, press `q` in the camera window to stop the program.
 
@@ -78,5 +78,3 @@ flowchart LR
 | `distance_in` | inches | 24 to 65 (Pi side), 0 to 200 (Arduino side) | `48.20` |
 | `angle_deg` | degrees, positive = marker is to the left | -25 to 25 | `-6.35` |
 | `arrow` | `L` (green) or `R` (red) | `L` or `R` | `L` |
-
-See the subfolder READMEs for the full list of status and error messages.
