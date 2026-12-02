@@ -3,7 +3,7 @@
 **Course:** EENG350, Systems Exploration, Engineering, and Design Laboratory
 **School:** Colorado School of Mines, Fall 2026
 **Team:** [Team 9]
-**Members:** [Megan Brady], [Nathan Gebre-Hiwot], [Jake Toschik], [Bryson Lapham]
+**Members:** [Megan Brady], [Nathan Gebre-Hiwot], [Jake Toschik], [Bryce Lapham]
 
 ## Project Overview
 
